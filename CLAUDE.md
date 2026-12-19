@@ -1,6 +1,6 @@
 # CLAUDE.md — gawtamcr.github.io
 
-Jekyll academic homepage for **Gawtam Chithra Ramesh** (MSc student, KTH Royal Institute of Technology; thesis at ABB Robotics).
+Jekyll homepage (academicpages / Minimal Mistakes theme) for **Gawtam Chithra Ramesh**, robotics engineer in Stockholm. MSc KTH 2026, thesis at ABB Robotics.
 
 ---
 
@@ -8,149 +8,116 @@ Jekyll academic homepage for **Gawtam Chithra Ramesh** (MSc student, KTH Royal I
 
 | File | Purpose |
 |------|---------|
-| `_pages/about.md` | **All visible content** — every section of the homepage lives here |
-| `_config.yml` | Site metadata, author sidebar links (name, bio, location, social links, CV URL, avatar) |
-| `_includes/author-profile.html` | Sidebar HTML template — renders links from `_config.yml` author block |
-| `_includes/head/custom.html` | Favicon links, MathJax config |
-| `images/` | All images (profile, favicons, pdf icon, blob.gif, etc.) |
+| `_pages/about.md` | **All visible content.** Every homepage section lives here, as raw HTML blocks inside Markdown |
+| `_sass/_home.scss` | Styles for the homepage components (the `h-` classes below). Imported at the end of `assets/css/main.scss` |
+| `_config.yml` | Site metadata and the sidebar (name, bio, description, location, links, CV URL, avatar) |
+| `_data/navigation.yml` | Top nav links. The masthead also has its own "Homepage" link to `#about-me` |
+| `_includes/head/custom.html` | Favicons and academicons. MathJax was removed (Dec 2026), as no page uses math |
+| `images/` | Profile photo, favicons, `proj-*.svg` card illustrations, CV PDF |
 
 ---
 
-## `about.md` Structure
+## Content rules
 
-The file is one long HTML-in-Markdown document. Sections in order:
-
-Builder-first order (Dec 2026, for the Antler application). Prose follows Gawtam's style: short sentences, no colons, semicolons or dashes. localE is deliberately kept off the site.
-
-1. **About Me** — prose paragraphs (plain Markdown)
-2. **Building** (`#building`, old `#projects` anchor kept) — CSS grid (`grid-template-columns: repeat(2,1fr)`). Each card has a left 90px tile (an SVG from `images/proj-*.svg` or a 36px emoji), then title, a grey "where · when" line, a one-sentence description, keyword tags and links. Hackathons and hands-on builds come first, then course and thesis projects.
-3. **Work Experience** (`#work-experiences`) — vertical timeline; dot color encodes role type
-4. **News** — vertical timeline, newest first. The `🛠️ Build` badge uses the green industry colors.
-5. **Publications** — one `<table>` per paper; left cell = pdf.png image linking to the paper; right cell = title, authors, venue, buttons
-6. **Honors and Awards** — flex column of left-bordered cards
-7. **Skills** — CSS grid of colored tag groups (Languages, Robotics, ML/DL, Tools, CAD)
-8. **Services and Responsibilities** — plain text with year labels
-9. **Education** (`#educations`) — plain text, two entries
-
-Never give the RAISE hackathon a month (Gawtam's accounts differ), and never cite thesis numbers.
+- Builder-first order (Dec 2026, for the Antler application).
+- Prose follows Gawtam's style: short sentences, no colons, semicolons or dashes. Titles may use "·". En dashes only in date ranges.
+- **localE is kept off the site entirely.**
+- Never give the RAISE hackathon a month. Never cite thesis numbers.
+- The Fixathon gets no placing and no "not announced".
+- The AI Apprentice and WattWitness live demos are down, so link only their code.
+- Facts come from `../../cv/CLAUDE.md` §5 and `../../cv/memory/master-profile.md`.
+- Each hackathon appears in at most About (one line), Building (card), News and Honors. Keep the wording short in each.
 
 ---
 
-## Section Patterns
+## `about.md` structure
 
-### Timeline (News & Work Experiences)
-```html
-<div style="position:relative;padding-left:28px;margin:16px 0;">
-<div style="position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:#e5e7eb;border-radius:1px;"></div>
+Keep every `<span class='anchor' id='...'>` under its heading. `_sass/_page.scss` has an `#about-me` margin hack and the nav links target these ids (`about-me`, `building`, `projects`, `work-experiences`, `news`, `publications`, `honors-and-awards`, `skills`, `services`, `educations`).
 
-<div style="position:relative;margin-bottom:14px;">
-  <div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:COLOR;border:2px solid white;box-shadow:0 0 0 2px COLOR;"></div>
-  <!-- News: date badge + text on two lines -->
-  <!-- Work: date · Role · Org on one line, then badge + keywords on second line -->
-</div>
-```
-
-**Dot colors:**
-- `#6366f1` (indigo) — upcoming/in-progress
-- `#3b82f6` (blue) — research/paper/position
-- `#10b981` (green) — industry
-- `#8b5cf6` (purple) — milestone/academic
-
-### Publication Table
-```html
-<table style="MARGIN-BOTTOM:10px;FONT-SIZE:13px;BORDER-COLLAPSE:collapse;TEXT-ALIGN:left;WIDTH:98%;BACKGROUND-COLOR:#f6fbfe">
-  <tr>
-    <td style="WIDTH:110px;BACKGROUND-COLOR:#e2eff9;padding:8px;TEXT-ALIGN:center;">
-      <a href="ARXIV_URL"><img src="./images/pdf.png" width="100" height="100"></a>
-    </td>
-    <td style="padding:10px 14px;">
-      <span style="font-weight:700;font-size:13px;">TITLE</span><br>
-      <span style="font-size:12px;color:#374151;">AUTHORS</span><br>
-      <em style="font-size:12px;">VENUE</em><br>
-      <a href="..." style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">LABEL</a>
-    </td>
-  </tr>
-</table>
-```
-
-### Project Card
-```html
-<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
-  <div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;">
-    <img src="./images/blob.gif" style="width:90px;height:100%;object-fit:cover;">
-  </div>
-  <div style="padding:12px 14px;">
-    <div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:8px;">TITLE</div>
-    <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
-      <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">TAG</span>
-    </div>
-    <a href="..." style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">LABEL</a>
-  </div>
-</div>
-```
-
-### Work Experience Entry
-```html
-<div style="position:relative;margin-bottom:14px;">
-  <div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:COLOR;border:2px solid white;box-shadow:0 0 0 2px COLOR;"></div>
-  <div style="font-size:13px;color:#374151;font-weight:600;">
-    <span style="font-size:11px;color:#9ca3af;font-weight:500;">MM/YYYY – MM/YYYY</span> · ROLE · <span style="font-weight:400;">ORG, CITY</span>
-  </div>
-  <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;">
-    <span style="background:BADGE_BG;color:BADGE_FG;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🔬 TYPE</span>
-    <span style="background:#f3f4f6;color:#374151;padding:1px 7px;border-radius:4px;font-size:11px;font-weight:600;">KEYWORD</span>
-  </div>
-</div>
-```
-
-**Badge colors by type:**
-- Research: `background:#dbeafe; color:#1e40af`
-- Industry: `background:#d1fae5; color:#065f46`
-- Academic: `background:#ede9fe; color:#4c1d95`
+1. **About Me**: a `.h-lead` paragraph, then three short paragraphs. Close with "Right now I am looking for people to build with." and the Calendly link, then the `.h-chips` highlight strip.
+2. **Building**: `.h-sub` labels split it into three groups.
+   - **Hackathons · 2026**: `.h-grid` of cards, best result first. The winning card adds `.h-card--top`.
+   - **Engineering and research**: Systemantics, Avishkar and the STL thesis.
+   - **Smaller projects**: an `.h-list` of course and research projects, one line each with a Code button.
+3. **Experience**: an `.h-tl` timeline, newest first, with one outcome line and at most 3 tags per role. The TA role lives in Services and the dual degree project in Education.
+4. **News**: an `.h-tl` with the latest 5 items. Dot colors are `--build` (green) for builds and `--award` (amber) for awards; the default is blue.
+5. **Publications**: an `.h-list` with the year in the lead column, title, authors (his name bold), venue and buttons.
+6. **Honors and Awards**: an `.h-list` of `.h-row--icon` rows. Hackathons go first, then Best Paper, YRF, Zeleros and exams.
+7. **Skills**: an `.h-skills` grid of `.h-skill` groups.
+8. **Services and Responsibilities**: an `.h-list` with year leads.
+9. **Education**: an `.h-list` with two rows.
 
 ---
 
-## `_config.yml` Author Block (sidebar)
+## Component patterns (`_sass/_home.scss`)
 
-Key fields — edit here to update sidebar:
-```yaml
-author:
-  name: "Gawtam Chithra Ramesh"
-  avatar: "images/profile.png"
-  bio: "Robotics Graduate Student at KTH"
-  location: "Stockholm, Sweden"
-  googlescholar: "https://scholar.google.com/citations?user=Qy-ByYcAAAAJ&hl=en"
-  cv: "https://gawtamcr.github.io/images/Gawtam_CV.pdf"
-  email: "gawtamcr3@gmail.com"
-  linkedin: "gawtamcr"
-  github: "gawtamcr"
+All styling is in classes; avoid inline `style=""` (it can't respond to phone widths). Don't indent raw HTML by 4 spaces, or kramdown turns it into a code block.
+
+### Card (`.h-grid` becomes one column under 768px)
+```html
+<div class="h-grid">
+<div class="h-card">
+<div class="h-card__icon">🔋</div>   <!-- or <img src="./images/proj-x.svg" alt=""> -->
+<div class="h-card__body">
+<div class="h-place">🥉 3rd place</div>   <!-- optional result pill -->
+<div class="h-card__title">TITLE</div>
+<div class="h-card__meta">Event · City · Mon YYYY</div>
+<div class="h-card__text">One or two sentences.</div>
+<div class="h-tags"><span class="h-tag">TAG</span></div>
+<a class="h-btn" href="URL" target="_blank">Code</a>
+</div>
+</div>
+</div>
 ```
+
+### List row (publications, honors, services, education, small projects)
+```html
+<div class="h-list">
+<div class="h-row"><div class="h-row__lead">2025</div><div class="h-row__body"><span class="h-row__title">TITLE</span> text <a class="h-btn" href="URL">Code</a></div></div>
+<div class="h-row h-row--icon"><div class="h-row__icon">🏆</div><div class="h-row__body">...</div></div>
+</div>
+```
+On phones, lead rows stack the year above the text, and icon rows stay side by side. `.h-row__sub` is grey secondary text.
+
+### Timeline (experience, news)
+```html
+<div class="h-tl">
+<div class="h-tl__item h-tl__item--award">   <!-- --award amber, --build green, none blue -->
+<div class="h-tl__head"><span class="h-tl__date">MM/YYYY – MM/YYYY</span><b>ROLE</b> · <span class="h-tl__org">ORG, CITY</span></div>
+<div class="h-tl__text">One outcome sentence.</div>
+<div class="h-tags">...</div>
+</div>
+</div>
+```
+
+The other classes are `.h-lead`, `.h-chips`/`.h-chip`, `.h-sub` and `.h-skills`/`.h-skill`/`.h-skill__name`. Links styled as buttons need `a.h-btn`, which overrides the theme's `.page__content a` underline.
 
 ---
 
 ## Images
 
 | File | Used for |
-|------|----------|
+|------|---------|
 | `images/profile.png` | Sidebar avatar |
-| `images/pdf.png` | Publication thumbnail (links to arXiv) |
-| `images/blob.gif` | Project card left-side image (all 6 cards) |
-| `images/favicon-32.png` | Browser favicon 32×32 |
-| `images/favicon-16.png` | Browser favicon 16×16 |
-| `images/favicon-apple-touch.png` | iOS home screen icon |
-| `images/kth-logo-blue.png` | KTH logo (available for use) |
+| `images/proj-systemantics.svg`, `proj-stl-flow.svg` | Card icons in Building |
+| `images/proj-semantic-map.svg`, `proj-vlm-dom.svg`, `proj-mapf.svg`, `proj-pacman.svg` | Former course cards, currently unused |
+| `images/favicon-*.png` | Favicons |
+| `images/Gawtam_CV.pdf` | Sidebar CV link (April 2026 version; a founder-oriented CV is planned) |
 
 ---
 
-## Placeholders to Fill In
+## Checking changes
 
-- None visible. The IMPROVE paper links to ResearchGate and the ICPR workshop paper to Springer (Dec 2026).
-- The CV PDF (`images/Gawtam_CV.pdf`) is from April 2026 and is due to be replaced by a founder-oriented CV.
-- Local build: the system Ruby 2.6 lacks bundler 2.2.19, so `bundle exec jekyll` fails until a Ruby toolchain is set up.
+- Local build fails because the system Ruby 2.6 lacks bundler 2.2.19.
+- To preview without a build:
+  1. Take the live page HTML and `assets/css/main.css`, and append `_sass/_home.scss`.
+  2. Swap in the converted `about.md` body.
+  3. Screenshot with headless Chrome. Use `--virtual-time-budget=15000`, or the fade-in leaves the page blank.
+- Headless Chrome will not go below 500px wide. To test a phone, put the page in a 390px iframe. Shift a tall iframe with `top:-Ypx` rather than scrolling to an anchor, because anchor scrolling leaves paint glitches in the screenshot.
 
 ---
 
 ## Deploy
 
-All changes are file edits only — push to `main` branch on GitHub, Pages builds automatically.
-Remote is SSH: `git@github.com:gawtamcr/gawtamcr.github.io.git`
+All changes are file edits only. Push to `main` on GitHub and Pages builds automatically.
+Remote: `https://github.com/gawtamcr/gawtamcr.github.io.git` (HTTPS).
