@@ -1,4 +1,46 @@
 <script src="assets/js/main.min.js"></script>
+<script>
+  /* Theme switch in the masthead */
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('theme-toggle');
+    var meta = document.getElementById('meta-theme-color');
+    function apply(t) {
+      root.setAttribute('data-theme', t);
+      if (btn) btn.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+      if (meta) meta.setAttribute('content', t === 'dark' ? '#0d1117' : '#ffffff');
+    }
+    apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+    if (btn) btn.addEventListener('click', function () {
+      var t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      apply(t);
+      try { localStorage.setItem('theme', t); } catch (e) {}
+    });
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var follow = function (e) {
+        var saved = null;
+        try { saved = localStorage.getItem('theme'); } catch (err) {}
+        if (!saved) apply(e.matches ? 'dark' : 'light');
+      };
+      if (mq.addEventListener) mq.addEventListener('change', follow);
+      else if (mq.addListener) mq.addListener(follow);
+    }
+  })();
+</script>
+
+
+<script>
+  /* Visitors who ask for reduced motion get a paused demo video with controls */
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var vids = document.querySelectorAll('video[autoplay]');
+    for (var i = 0; i < vids.length; i++) {
+      vids[i].removeAttribute('autoplay');
+      vids[i].pause();
+      vids[i].setAttribute('controls', '');
+    }
+  }
+</script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}

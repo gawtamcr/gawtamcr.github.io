@@ -84,13 +84,14 @@ Right now I am looking for people to build with. If that could be you, <a href="
 </div>
 </div>
 
-<div class="h-card">
-<div class="h-card__icon">♟️</div>
+<div class="h-card h-card--media">
+<video class="h-card__video" src="./images/erh-chess.mp4" poster="./images/erh-chess-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo of the SO-101 robot arm moving a piece on a chess board"></video>
 <div class="h-card__body">
-<div class="h-card__title">Chess with a world action model</div>
+<div class="h-card__title">Robot arm that moves chess pieces</div>
 <div class="h-card__meta">ERH Physical AI Hackathon · Zurich · Oct 2026</div>
-<div class="h-card__text">My team fine-tuned the FLUX world action model to play chess over one hackathon weekend.</div>
-<div class="h-tags"><span class="h-tag">World Models</span><span class="h-tag">Fine-Tuning</span><span class="h-tag">Physical AI</span></div>
+<div class="h-card__text">Over one weekend my team taught an SO-101 robot arm to move pieces on a real chess board. We recorded teleoperated demos, fine-tuned the FLUX world action model on them and fixed a normalization issue in the open model along the way. The policy runs on a remote GPU and drives the arm with one command.</div>
+<div class="h-tags"><span class="h-tag">World Models</span><span class="h-tag">Fine-Tuning</span><span class="h-tag">LeRobot</span><span class="h-tag">Physical AI</span></div>
+<a class="h-btn" href="https://github.com/niru-5/erh-hackathon-orchestrators" target="_blank">Code</a>
 </div>
 </div>
 
@@ -211,7 +212,7 @@ Right now I am looking for people to build with. If that could be you, <a href="
 <div class="h-tl">
 <div class="h-tl__item h-tl__item--build"><div class="h-tl__head"><span class="h-tl__date">Dec 2026</span>At the <b>Norrsken Fixathon</b> in Stockholm, my team built never-repeating animal calls for wildlife deterrence.</div></div>
 <div class="h-tl__item h-tl__item--award"><div class="h-tl__head"><span class="h-tl__date">Nov 2026</span>3rd place and USD 2,000 at the <b>Vultr Agent Runtime Hackathon</b> in Stockholm with WattWitness.</div></div>
-<div class="h-tl__item h-tl__item--build"><div class="h-tl__head"><span class="h-tl__date">Oct 2026</span>At the <b>ERH Physical AI Hackathon</b> in Zurich, my team fine-tuned the FLUX world action model to play chess.</div></div>
+<div class="h-tl__item h-tl__item--build"><div class="h-tl__head"><span class="h-tl__date">Oct 2026</span>At the <b>ERH Physical AI Hackathon</b> in Zurich, my team fine-tuned the FLUX world action model so a robot arm moves pieces on a real chess board.</div></div>
 <div class="h-tl__item h-tl__item--award"><div class="h-tl__head"><span class="h-tl__date">Oct 2026</span>Won the Stockholm hub of the <b>Hack-Nation 7th Global AI Hackathon</b> with AI Apprentice.</div></div>
 <div class="h-tl__item"><div class="h-tl__head"><span class="h-tl__date">Sep 2026</span>Presented our privacy-aware 3D scene graph work at the <b>ECCV 2026 PFATCV</b> workshop in Malmö. The paper is also accepted at an <b>ICPR 2026</b> workshop.</div></div>
 </div>

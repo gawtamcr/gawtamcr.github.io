@@ -45,6 +45,19 @@
   .h-card__icon img { width: 40px; height: 40px; }
 }
 
+/* Full-width card with a portrait demo video in place of the icon.
+   "span 2" instead of "1 / -1" because old Sass may divide the latter. */
+.h-card--media { grid-column: span 2; align-items: center; }
+.h-card__video {
+  flex: 0 0 150px; width: 150px; height: 267px; border-radius: 10px;
+  object-fit: cover; background: #111827; display: block;
+}
+@media (max-width: 768px) { .h-card--media { grid-column: auto; } }
+@media (max-width: 480px) {
+  .h-card--media { flex-direction: column; align-items: flex-start; }
+  .h-card__video { flex: none; width: 100%; max-width: 200px; height: auto; }
+}
+
 /* Tags and buttons */
 .h-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 8px; }
 .h-tag {

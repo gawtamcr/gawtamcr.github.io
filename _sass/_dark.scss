@@ -1,0 +1,94 @@
+/* Dark theme and its switch.
+   A script in _includes/head/custom.html sets html[data-theme] before the
+   first paint (saved choice, else the system setting). The #theme-toggle
+   button in _includes/masthead.html flips it and saves the choice.
+   Plain CSS, kept valid SCSS. Palette:
+   page #0d1117 · surface #161b22 · raised #21262d · border #30363d
+   text #c9d1d9 · strong #e6edf3 · muted #8b949e · link #79b8ff */
+
+/* ---------- Switch button (both themes) ---------- */
+.masthead__menu { display: flex; align-items: center; }
+.masthead__menu .greedy-nav { flex: 1 1 auto; }
+.theme-toggle {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; margin-left: 12px; padding: 0;
+  border: 1px solid #e5e7eb; border-radius: 50%; background: transparent;
+  color: #6b7280; font-size: 15px; cursor: pointer;
+}
+.theme-toggle:hover { color: #111827; border-color: #9ca3af; }
+.theme-toggle:focus { outline: 2px solid #3b82f6; outline-offset: 2px; }
+.theme-toggle .fa-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .fa-sun { display: inline-block; }
+html[data-theme="dark"] .theme-toggle .fa-moon { display: none; }
+html[data-theme="dark"] .theme-toggle { border-color: #30363d; color: #e3b341; }
+html[data-theme="dark"] .theme-toggle:hover { border-color: #8b949e; color: #f2cc60; }
+
+/* ---------- Base ---------- */
+html[data-theme="dark"] { color-scheme: dark; background-color: #0d1117; }
+html[data-theme="dark"] body { background-color: #0d1117; color: #c9d1d9; }
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3,
+html[data-theme="dark"] h4, html[data-theme="dark"] h5, html[data-theme="dark"] h6 { color: #e6edf3; }
+html[data-theme="dark"] .page__content h1 { border-bottom-color: #30363d; }
+html[data-theme="dark"] strong, html[data-theme="dark"] b { color: #e6edf3; }
+html[data-theme="dark"] a, html[data-theme="dark"] a:visited { color: #79b8ff; }
+html[data-theme="dark"] a:hover { color: #a5d0ff; }
+html[data-theme="dark"] ::selection { color: #fff; background: #388bfd; }
+html[data-theme="dark"] hr { border-color: #30363d; }
+
+/* ---------- Masthead and nav ---------- */
+html[data-theme="dark"] .masthead { background-color: #0d1117; border-bottom-color: #30363d; }
+html[data-theme="dark"] .greedy-nav { background: #0d1117; }
+html[data-theme="dark"] .greedy-nav a, html[data-theme="dark"] .greedy-nav a:visited { color: #8b949e; }
+html[data-theme="dark"] .greedy-nav a:hover { color: #e6edf3; }
+html[data-theme="dark"] .greedy-nav .visible-links a:before { background: #388bfd; }
+html[data-theme="dark"] .greedy-nav button { background-color: #30363d; }
+html[data-theme="dark"] .greedy-nav .hidden-links { background: #161b22; border-color: #30363d; box-shadow: 0 0 10px rgba(0, 0, 0, 0.6); }
+html[data-theme="dark"] .greedy-nav .hidden-links:before { border-color: #30363d transparent; }
+html[data-theme="dark"] .greedy-nav .hidden-links:after { border-color: #161b22 transparent; }
+html[data-theme="dark"] .greedy-nav .hidden-links a:hover { background: #21262d; color: #e6edf3; }
+
+/* ---------- Sidebar ---------- */
+html[data-theme="dark"] .sidebar .fa, html[data-theme="dark"] .sidebar .fas,
+html[data-theme="dark"] .sidebar .fab, html[data-theme="dark"] .sidebar .ai { color: #c9d1d9; }
+html[data-theme="dark"] .sidebar .fa-linkedin { color: #4ea3e0; }
+html[data-theme="dark"] .sidebar a, html[data-theme="dark"] .sidebar a:visited { color: inherit; }
+/* The links list is a dropdown only below the theme's $large (1200px) */
+@media (max-width: 1199px) {
+  html[data-theme="dark"] .author__urls { background: #161b22; border-color: #30363d; }
+  html[data-theme="dark"] .author__urls:before { border-color: #30363d transparent; }
+  html[data-theme="dark"] .author__urls:after { border-color: #161b22 transparent; }
+}
+html[data-theme="dark"] .author__avatar img { border-color: #30363d; }
+
+/* ---------- Homepage components (_home.scss) ---------- */
+html[data-theme="dark"] .page__content .h-lead { color: #e6edf3; }
+html[data-theme="dark"] .h-chip { background: #161b22; border-color: #30363d; color: #e6edf3; }
+html[data-theme="dark"] .h-sub { color: #8b949e; }
+html[data-theme="dark"] .h-card { background: #161b22; border-color: #30363d; }
+html[data-theme="dark"] .h-card--top { border-color: #9e6a03; box-shadow: 0 1px 0 #5c3d00; }
+/* Emoji are drawn for light backgrounds (a black chess piece vanishes on dark),
+   so icon tiles stay a soft light tone, like the SVG illustrations */
+html[data-theme="dark"] .h-card__icon { background: #cdd7e3; }
+html[data-theme="dark"] .h-card__title { color: #e6edf3; }
+html[data-theme="dark"] .h-card__meta { color: #8b949e; }
+html[data-theme="dark"] .h-card__text { color: #c9d1d9; }
+html[data-theme="dark"] .h-place { background: #3d2e00; color: #f2cc60; }
+html[data-theme="dark"] .h-tag { background: #21262d; color: #c9d1d9; }
+html[data-theme="dark"] .page__content a.h-btn,
+html[data-theme="dark"] .page__content a.h-btn:visited { background: #12304f; color: #9ecbff; }
+html[data-theme="dark"] .page__content a.h-btn:hover { background: #1a4370; color: #cae4ff; }
+html[data-theme="dark"] .h-row { border-bottom-color: #21262d; }
+html[data-theme="dark"] .h-row__lead { color: #8b949e; }
+html[data-theme="dark"] .h-row__body { color: #c9d1d9; }
+html[data-theme="dark"] .h-row__title { color: #e6edf3; }
+html[data-theme="dark"] .h-row__sub { color: #8b949e; }
+html[data-theme="dark"] .h-tl:before { background: #30363d; }
+html[data-theme="dark"] .h-tl__item:before { background: #388bfd; box-shadow: 0 0 0 3px #0d1117; }
+html[data-theme="dark"] .h-tl__item--award:before { background: #d29922; }
+html[data-theme="dark"] .h-tl__item--build:before { background: #2ea043; }
+html[data-theme="dark"] .h-tl__head { color: #e6edf3; }
+html[data-theme="dark"] .h-tl__date { color: #8b949e; }
+html[data-theme="dark"] .h-tl__org { color: #a8b1bb; }
+html[data-theme="dark"] .h-tl__text { color: #c9d1d9; }
+html[data-theme="dark"] .h-skill { border-color: #30363d; background: #161b22; }
+html[data-theme="dark"] .h-skill__name { color: #8b949e; }

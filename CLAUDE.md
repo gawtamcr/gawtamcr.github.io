@@ -12,7 +12,8 @@ Jekyll homepage (academicpages / Minimal Mistakes theme) for **Gawtam Chithra Ra
 | `_sass/_home.scss` | Styles for the homepage components (the `h-` classes below). Imported at the end of `assets/css/main.scss` |
 | `_config.yml` | Site metadata and the sidebar (name, bio, description, location, links, CV URL, avatar) |
 | `_data/navigation.yml` | Top nav links. The masthead also has its own "Homepage" link to `#about-me` |
-| `_includes/head/custom.html` | Favicons and academicons. MathJax was removed (Dec 2026), as no page uses math |
+| `_includes/head/custom.html` | Favicons, academicons and the early theme script. MathJax was removed (Dec 2026), as no page uses math |
+| `_sass/_dark.scss` | Dark theme and the theme switch button. Imported after `home` in `assets/css/main.scss` |
 | `images/` | Profile photo, favicons, `proj-*.svg` card illustrations, CV PDF |
 
 ---
@@ -77,7 +78,16 @@ All styling is in classes; avoid inline `style=""` (it can't respond to phone wi
 <div class="h-row h-row--icon"><div class="h-row__icon">🏆</div><div class="h-row__body">...</div></div>
 </div>
 ```
-On phones, lead rows stack the year above the text, and icon rows stay side by side. `.h-row__sub` is grey secondary text.
+On phones, lead rows stack the year above the text, and icon rows stay side by side.
+
+### Media card (full width, portrait demo video instead of the icon)
+```html
+<div class="h-card h-card--media">
+<video class="h-card__video" src="./images/x.mp4" poster="./images/x-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="..."></video>
+<div class="h-card__body">...</div>
+</div>
+```
+The video tile is sized for 9:16 video (150×267). It spans both grid columns (`span 2`, not `1 / -1`, which old Sass may divide) and stacks above the text on phones. A script in `_includes/scripts.html` pauses autoplay videos and shows controls for visitors who prefer reduced motion. The ERH card uses `images/erh-chess.mp4` and its poster, copied from the teammate's page niru-5.github.io. `.h-row__sub` is grey secondary text.
 
 ### Timeline (experience, news)
 ```html
@@ -91,6 +101,15 @@ On phones, lead rows stack the year above the text, and icon rows stay side by s
 ```
 
 The other classes are `.h-lead`, `.h-chips`/`.h-chip`, `.h-sub` and `.h-skills`/`.h-skill`/`.h-skill__name`. Links styled as buttons need `a.h-btn`, which overrides the theme's `.page__content a` underline.
+
+---
+
+## Dark theme
+
+- **Default.** A script at the top of `_includes/head/custom.html` sets `html[data-theme]` before the first paint. It uses the saved choice in `localStorage.theme`, otherwise the system setting.
+- **Switch.** The `#theme-toggle` button (moon and sun icons) sits in `_includes/masthead.html`, outside `#site-nav` so the greedy nav script never moves it. Its click handler is in `_includes/scripts.html`. It flips the theme, saves it, updates `aria-pressed` and the `meta-theme-color` tag, and follows system changes until the visitor picks a theme.
+- **Styles.** Dark rules in `_dark.scss` are plain overrides under `html[data-theme="dark"]` (no CSS variables, to stay safe with the GitHub Pages Sass). A new `h-` class with a color needs a matching dark rule there.
+- **Icon tiles.** These stay a soft light tone in dark mode, because emoji like ♟️ are drawn for light backgrounds.
 
 ---
 
