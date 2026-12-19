@@ -20,7 +20,7 @@ redirect_from:
 
 I'm Gawtam, a robotics engineer in Stockholm. I break a problem down to first principles and build a prototype fast to see where it breaks.
 
-At **Systemantics** I built the complete real-time controller for a family of collaborative robots. At **IIT Madras** I led the team that built the first custom battery management system in the Indian Hyperloop scene. More recently I have built AI agents at hackathons in Paris and Zurich.
+At **Systemantics** I built the complete real-time controller for a family of collaborative robots. At **IIT Madras** I led the team that built the first custom battery management system in the Indian Hyperloop scene. In 2026 I built at five AI hackathons. I won the Stockholm hub of the Hack-Nation Global AI Hackathon, took 3rd place at the Vultr Agent Runtime Hackathon and placed 4th at the RAISE Summit in Paris.
 
 I finished my MSc in Systems, Control and Robotics at **KTH** in 2026. My thesis at **ABB Robotics** steered a generative motion model with temporal logic rules, so one model can meet new requirements without retraining. Before that I worked on 3D scene graphs at **Ericsson Research**, where our paper won a Best Paper Award.
 
@@ -34,10 +34,44 @@ If you want to talk about building something, <a href="https://calendly.com/gawt
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:16px 0;">
 
 <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">🎙️</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">AI Apprentice, a Voice Agent That Learns from Experts</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Hack-Nation 7th Global AI Hackathon · ElevenLabs challenge · Oct 2026 · <span style="color:#b45309;font-weight:700;">🏆 Winner, Stockholm hub</span></div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">It watches an expert's screen, asks why at natural pauses and turns the answers into a map of the process with guardrails. A voice tutor then coaches a new hire and blocks a wrong decision before it is saved.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Voice Agents</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">ElevenLabs</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Next.js</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Claude</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Gemini</span>
+</div>
+<a href="https://github.com/gawtamcr/ai-apprentice" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">Code</a>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">⚡</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">WattWitness, Verified Energy Savings</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Vultr Agent Runtime Hackathon · Stockholm · Nov 2026 · <span style="color:#b45309;font-weight:700;">🥉 3rd place, USD 2,000</span></div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Checks whether an energy upgrade really delivered the savings it promised. An AI agent does the auditor's math in locked sandboxes, a second model re-checks every key number, and the run is signed so owner and contractor can both verify it.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">AI Agents</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Sandboxing</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">FastAPI</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Docker</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Vultr</span>
+</div>
+<a href="https://github.com/AparnaRameshPai/wattwitness" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">Code</a>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
 <div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">🛠️</div>
 <div style="padding:12px 14px;">
 <div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Fault-Diagnosis Agent for a Self-Driving Car</div>
-<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Cursor Hackathon · RAISE Summit, Paris · 2026</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Cursor Hackathon · RAISE Summit, Paris · 2026 · <span style="color:#b45309;font-weight:700;">🏅 4th place</span></div>
 <div style="font-size:12px;color:#374151;margin-bottom:8px;">Built with a team of four in about 12 hours. The agent reads the car's live steering signals, diagnoses faults and cites the requirement behind each diagnosis.</div>
 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">LLM Agents</span>
@@ -45,6 +79,22 @@ If you want to talk about building something, <a href="https://calendly.com/gawt
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">ROS 2</span>
 </div>
 <a href="https://github.com/gawtamcr/cursor-hack" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">Code</a>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">🦌</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Never-Repeating Animal Calls for Wildlife Deterrence</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Norrsken Fixathon Stockholm · Flox physical AI track · Dec 2026</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Animals learn to ignore a deterrent sound they hear every night. My team fine-tuned an open text-to-audio flow model on about 1,100 field recordings, so a short prompt gives a new, realistic call every time.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Text-to-Audio</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Flow Matching</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Fine-Tuning</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Bioacoustics</span>
+</div>
+<a href="https://github.com/gawtamcr/flox-fixathon" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">Code</a>
 </div>
 </div>
 
@@ -336,6 +386,18 @@ If you want to talk about building something, <a href="https://calendly.com/gawt
 
 <div style="position:relative;margin-bottom:14px;">
 <div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.12</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🛠️ Build</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">At the <strong>Norrsken Fixathon</strong> in Stockholm, my team built never-repeating animal calls for wildlife deterrence on the Flox physical AI track.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#f59e0b;border:2px solid white;box-shadow:0 0 0 2px #f59e0b;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.11</span>&nbsp;<span style="background:#fef3c7;color:#78350f;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🏆 Award</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Took 3rd place and USD 2,000 at the <strong>Vultr Agent Runtime Hackathon</strong> in Stockholm with WattWitness, which checks whether an energy upgrade really saved what it promised.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
 <div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.10</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🛠️ Build</span></div>
 <div style="margin-top:3px;font-size:13px;color:#374151;">At the <strong>ERH Physical AI Hackathon</strong> in Zurich, my team fine-tuned the FLUX world action model to play chess.</div>
 </div>
@@ -343,7 +405,7 @@ If you want to talk about building something, <a href="https://calendly.com/gawt
 <div style="position:relative;margin-bottom:14px;">
 <div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
 <div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.10</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🛠️ Build</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Took part in the <strong>Hack-Nation 7th Global AI Hackathon</strong>.</div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Won the Stockholm hub of the <strong>Hack-Nation 7th Global AI Hackathon</strong> with AI Apprentice, on the ElevenLabs challenge.</div>
 </div>
 
 <div style="position:relative;margin-bottom:14px;">
@@ -474,6 +536,21 @@ If you want to talk about building something, <a href="https://calendly.com/gawt
 <div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
 <span style="font-size:20px;line-height:1;">🏆</span>
 <span style="font-size:13px;color:#374151;font-weight:500;"><strong>Best Paper Award (Long Oral)</strong>, IMPROVE 2026, for "Robust Object-layer Construction of 3D Scene Graphs Using Instance Segmentation"</span>
+</div>
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🏆</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>Winner, Stockholm hub</strong>, Hack-Nation 7th Global AI Hackathon, ElevenLabs challenge, with AI Apprentice (2026)</span>
+</div>
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🥉</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>3rd place and USD 2,000</strong>, Vultr Agent Runtime Hackathon, Stockholm, with WattWitness (2026)</span>
+</div>
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🏅</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>4th place</strong>, Cursor hackathon at the RAISE Summit, Paris (2026)</span>
 </div>
 
 <div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
