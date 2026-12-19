@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Gawtam Chithra Ramesh"
-description              : "Gawtam's Homepage."
+description              : "Robotics engineer. Real-time robot control, generative motion planning and AI agents."
 repository               : "gawtamcr/gawtamcr.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Gawtam Chithra Ramesh"
   avatar           : "images/profile.png"
-  bio              : "Robotics Graduate Student at KTH"
+  bio              : "Robotics engineer and builder"
   location         : "Stockholm, Sweden"
   employer         :
   pubmed           : 
@@ -137,7 +137,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/Stockholm # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

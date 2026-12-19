@@ -20,16 +20,19 @@ Jekyll academic homepage for **Gawtam Chithra Ramesh** (MSc student, KTH Royal I
 
 The file is one long HTML-in-Markdown document. Sections in order:
 
-1. **About Me** — prose paragraph (plain Markdown)
-2. **Research Interests** — two colored cards (`#eff6ff` blue, `#faf5ff` purple), each with bullet entries + links
-3. **News** — vertical timeline (`.position:relative; padding-left:28px`) with colored dots per entry type
-4. **Publications** — one `<table>` per paper; left cell = pdf.png image linking to arXiv; right cell = title, authors, venue, buttons
-5. **Projects** — CSS grid (`grid-template-columns: repeat(2,1fr)`), each card = left 90px blob.gif + right content pane with title, keyword tags, links
-6. **Work Experiences** — same vertical timeline style as News; dot color encodes role type
+Builder-first order (Dec 2026, for the Antler application). Prose follows Gawtam's style: short sentences, no colons, semicolons or dashes. localE is deliberately kept off the site.
+
+1. **About Me** — prose paragraphs (plain Markdown)
+2. **Building** (`#building`, old `#projects` anchor kept) — CSS grid (`grid-template-columns: repeat(2,1fr)`). Each card has a left 90px tile (an SVG from `images/proj-*.svg` or a 36px emoji), then title, a grey "where · when" line, a one-sentence description, keyword tags and links. Hackathons and hands-on builds come first, then course and thesis projects.
+3. **Work Experience** (`#work-experiences`) — vertical timeline; dot color encodes role type
+4. **News** — vertical timeline, newest first. The `🛠️ Build` badge uses the green industry colors.
+5. **Publications** — one `<table>` per paper; left cell = pdf.png image linking to the paper; right cell = title, authors, venue, buttons
+6. **Honors and Awards** — flex column of left-bordered cards
 7. **Skills** — CSS grid of colored tag groups (Languages, Robotics, ML/DL, Tools, CAD)
-8. **Honors and Awards** — flex column of left-bordered cards
-9. **Services and Responsibilities** — plain text with year labels
-10. **Educations** — plain text, two entries
+8. **Services and Responsibilities** — plain text with year labels
+9. **Education** (`#educations`) — plain text, two entries
+
+Never give the RAISE hackathon a month (Gawtam's accounts differ), and never cite thesis numbers.
 
 ---
 
@@ -141,8 +144,9 @@ author:
 
 ## Placeholders to Fill In
 
-- `https://arxiv.org/abs/XXXX.XXXXX` — arXiv IDs for IMPROVE 2026 and ICPR 2026 papers
-- `[GAWTAM_TO_FILL: GitHub repo URL]` — ROMADO code repo URL (line ~136 in about.md)
+- None visible. The IMPROVE paper links to ResearchGate and the ICPR workshop paper to Springer (Dec 2026).
+- The CV PDF (`images/Gawtam_CV.pdf`) is from April 2026 and is due to be replaced by a founder-oriented CV.
+- Local build: the system Ruby 2.6 lacks bundler 2.2.19, so `bundle exec jekyll` fails until a Ruby toolchain is set up.
 
 ---
 

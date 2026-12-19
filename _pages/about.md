@@ -18,189 +18,91 @@ redirect_from:
 # About Me
 <span class='anchor' id='about-me'></span>
 
-I'm a graduate researcher at the **KTH Royal Institute of Technology**, finishing my MSc in Systems, Control & Robotics with a thesis at **ABB Robotics** on generative models for long-horizon manipulation under formal specifications.
+I'm Gawtam, a robotics engineer in Stockholm. I break a problem down to first principles and build a prototype fast to see where it breaks.
 
-My current work uses flow matching steered by Signal Temporal Logic robustness gradients to plan robot trajectories that satisfy task specifications without retraining for each new task. Before this, I worked on 3D scene graphs at **Ericsson Research** (lead author on two submissions to IMPROVE 2026 and ICPR 2026), and on deformable object manipulation with vision-language models at the **KTH Robotics, Perception & Learning lab** (presented at ROMADO @ IROS 2025).
+At **Systemantics** I built the complete real-time controller for a family of collaborative robots. At **IIT Madras** I led the team that built the first custom battery management system in the Indian Hyperloop scene. More recently I have built AI agents at hackathons in Paris and Zurich.
 
-I'm drawn to methods that compose - small, well-understood building blocks combined at inference time, rather than monolithic policies retrained per task. Before Sweden, I completed a Dual Degree (B.Tech Engineering Design + M.Tech Robotics) at **IIT Madras**, with hands-on experience deploying real robotic systems at Systemantics, Yaskawa, and Imaginate.
+I finished my MSc in Systems, Control and Robotics at **KTH** in 2026. My thesis at **ABB Robotics** steered a generative motion model with temporal logic rules, so one model can meet new requirements without retraining. Before that I worked on 3D scene graphs at **Ericsson Research**, where our paper won a Best Paper Award.
 
-If any of this resonates — or you just want to chat robots — feel free to <a href="https://calendly.com/gawtamcr3/gawtam-online" target="_blank">book a quick 15-minute call</a>.
-
-
-# Research Interests
-<span class='anchor' id='research-interests'></span>
-
-<div style="display:flex;flex-direction:column;gap:14px;margin:16px 0;">
-
-<div style="background:#eff6ff;border-left:4px solid #3b82f6;border-radius:8px;padding:16px 20px;">
-<p style="font-size:15px;font-weight:700;color:#1e3a8a;margin:0 0 8px 0;">🤖 Generative Models for Robot Control</p>
-<p style="font-size:13px;color:#374151;margin:0 0 12px 0;">Using formal specifications and learning together - neither replaces the other.</p>
-<div style="margin-bottom:8px;">
-<span style="font-size:13px;color:#374151;font-weight:500;">Signal Temporal Logic + Flow Matching for long-horizon planning</span><br>
-<a href="#projects" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">Thesis</a>
-</div>
-<div style="margin-bottom:8px;">
-<span style="font-size:13px;color:#374151;font-weight:500;">Vision-Language Models with structured taxonomies for manipulation</span><br>
-<a href="#publications" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">IROS 2025 ROMADO</a>
-</div>
-<div style="margin-bottom:0;">
-<span style="font-size:13px;color:#374151;font-weight:500;">Behavior Trees + RL for compositional task execution</span><br>
-<a href="#projects" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">Project</a>
-</div>
-</div>
-
-<div style="background:#faf5ff;border-left:4px solid #a855f7;border-radius:8px;padding:16px 20px;">
-<p style="font-size:15px;font-weight:700;color:#581c87;margin:0 0 8px 0;">🗺️ Perception, Mapping &amp; Multi-Agent Planning</p>
-<p style="font-size:13px;color:#374151;margin:0 0 12px 0;">Building the spatial substrate that learning-based control needs.</p>
-<div style="margin-bottom:8px;">
-<span style="font-size:13px;color:#374151;font-weight:500;">3D Scene Graphs and privacy-preserving real-time mapping</span><br>
-<a href="#publications" style="background:#e9d5ff;color:#6b21a8;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">IMPROVE 2026</a>
-<a href="#publications" style="background:#f3f4f6;color:#4b5563;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">ICPR 2026 (Under Review)</a>
-</div>
-<div style="margin-bottom:8px;">
-<span style="font-size:13px;color:#374151;font-weight:500;">Open-vocabulary semantic mapping with foundation models</span><br>
-<a href="#projects" style="background:#f3f4f6;color:#4b5563;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">Project</a>
-</div>
-<div style="margin-bottom:0;">
-<span style="font-size:13px;color:#374151;font-weight:500;">Multi-Agent Path Finding with Conflict-Based Search</span><br>
-<a href="#projects" style="background:#f3f4f6;color:#4b5563;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:2px 3px 2px 0;display:inline-block;">Project</a>
-</div>
-</div>
-
-</div>
+If you want to talk about building something, <a href="https://calendly.com/gawtamcr3/gawtam-online" target="_blank">book a quick 15 minute call</a>.
 
 
-# News
-<span class='anchor' id='news'></span>
-
-<div style="position:relative;padding-left:28px;margin:16px 0;">
-<div style="position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:#e5e7eb;border-radius:1px;"></div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#6366f1;border:2px solid white;box-shadow:0 0 0 2px #6366f1;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.04</span>&nbsp;<span style="background:#e0e7ff;color:#3730a3;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">📄 Paper</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Working on STL-guided flow matching for long-horizon manipulation as my MSc thesis at <strong>ABB Robotics</strong>. Targeting submission to a top robotics venue.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#f59e0b;border:2px solid white;box-shadow:0 0 0 2px #f59e0b;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.05</span>&nbsp;<span style="background:#fef3c7;color:#78350f;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🏆 Award</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Our 3D scene graph paper won <strong>Best Paper Award (Long Oral)</strong> at <strong>IMPROVE 2026</strong>.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#3b82f6;border:2px solid white;box-shadow:0 0 0 2px #3b82f6;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.01</span>&nbsp;<span style="background:#dbeafe;color:#1e40af;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">👔 Position</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Started Master's Thesis research at <strong>ABB Robotics</strong>, focusing on generative models for safe long-horizon manipulation under formal specifications.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#3b82f6;border:2px solid white;box-shadow:0 0 0 2px #3b82f6;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2025.10</span>&nbsp;<span style="background:#dbeafe;color:#1e40af;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">📄 Paper</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Presented our work on taxonomy-guided vision-language models at the <strong>IROS 2025 ROMADO</strong> workshop.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2025.07</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">👔 Position</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Joined Device Research Internship analyzing 3D Scene Graphs at <strong>Ericsson Research</strong> in Lund, Sweden.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#8b5cf6;border:2px solid white;box-shadow:0 0 0 2px #8b5cf6;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2024.08</span>&nbsp;<span style="background:#ede9fe;color:#4c1d95;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🎓 Milestone</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Started Master of Science in Systems, Controls, and Robotics at <strong>KTH Royal Institute of Technology</strong>.</div>
-</div>
-
-<div style="position:relative;margin-bottom:14px;">
-<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#8b5cf6;border:2px solid white;box-shadow:0 0 0 2px #8b5cf6;"></div>
-<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2024.05</span>&nbsp;<span style="background:#ede9fe;color:#4c1d95;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🎓 Milestone</span></div>
-<div style="margin-top:3px;font-size:13px;color:#374151;">Graduated with Dual Degree in Engineering Design and Robotics at <strong>IIT Madras</strong>, concluding a thesis on Structure from Motion using COLMAP.</div>
-</div>
-
-</div>
-
-
-# Publications
-<span class='anchor' id='publications'></span>
-
-<p style="font-size:13px;color:#374151;margin-bottom:16px;"><em>For the full publication list, see my <a href="https://scholar.google.com/citations?user=Qy-ByYcAAAAJ&hl=en" target="_blank">Google Scholar</a>.</em></p>
-
-<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
-  <tbody>
-  <tr>
-    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
-      <a href="https://openreview.net/pdf?id=ZENyCqjkxa" target="_blank">
-        <img src="./images/pdf.png" width="100" height="100">
-      </a>
-    </td>
-    <td style="padding:10px 14px;">
-      <span style="font-weight:700;font-size:13px;">Scene Understanding in Deformable Object Manipulation via Taxonomy-Guided Vision-Language Models</span>
-      <br><span style="font-size:12px;color:#374151;"><b>Gawtam Chithra Ramesh</b>, David Blanco-Mulero, Yifei Dong, Júlia Borràs Sol, Carme Torras, Florian T. Pokorny</span>
-      <br><em style="font-size:12px;">IROS 2025 ROMADO Workshop</em>
-      <br style="margin-top:6px;">
-      <a href="https://openreview.net/pdf?id=ZENyCqjkxa" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">paper</a>
-      <a href="https://sites.google.com/view/tax-guided-vlm?pli=1" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">project page</a>
-      <a href="https://github.com/gawtamcr/vlm-taxonomy" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">code</a>
-    </td>
-  </tr>
-  </tbody>
-</table>
-
-<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
-  <tbody>
-  <tr>
-    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
-      <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank">
-        <img src="./images/pdf.png" width="100" height="100">
-      </a>
-    </td>
-    <td style="padding:10px 14px;">
-      <span style="font-weight:700;font-size:13px;">Robust Object-layer Construction of 3D Scene Graphs Using Instance Segmentation</span>
-      <br><span style="font-size:12px;color:#374151;"> <b>Gawtam Chithra Ramesh</b>, Püren Güler, Hiba Alqaysi, Marcus Valtonen Örnhag1, Héctor Caltenco, and Erdal Akin </span>
-      <br><em style="font-size:12px;">IMPROVE 2026 (Accepted)</em>
-      <br style="margin-top:6px;">
-      <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">arXiv</a>
-      <span style="background:#d1fae5;color:#065f46;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;display:inline-block;margin:4px 3px 0 0;">paper – to appear</span>
-      <span style="background:#fef3c7;color:#78350f;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;display:inline-block;margin:4px 3px 0 0;">🏆 Best Paper Award · Long Oral</span>
-      <!-- <br><span style="font-size:12px;color:#6b7280;margin-top:4px;display:block;">[GAWTAM_TO_FILL: 1–2 sentence description of the paper]</span> -->
-    </td>
-  </tr>
-  </tbody>
-</table>
-
-<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
-  <tbody>
-  <tr>
-    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
-      <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank">
-        <img src="./images/pdf.png" width="100" height="100">
-      </a>
-    </td>
-    <td style="padding:10px 14px;">
-      <span style="font-weight:700;font-size:13px;">Synchronized RGB-D Inpainting for Privacy-Aware 3D Scene Graph Construction</span>
-      <br><span style="font-size:12px;color:#374151;"><b>Gawtam Chithra Ramesh</b>, Püren Güler, Hiba Alqaysi, Marcus Valtonen Örnhag1, Héctor Caltenco, Kayode Sakariyah Adewole, and Erdal Akin </span>
-      <br><em style="font-size:12px;">ICPR 2026 (Under Review)</em>
-      <br style="margin-top:6px;">
-      <a href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">arXiv</a>
-      <!-- <br><span style="font-size:12px;color:#6b7280;margin-top:4px;display:block;">[GAWTAM_TO_FILL: 1–2 sentence description of the paper]</span> -->
-    </td>
-  </tr>
-  </tbody>
-</table>
-
-
-# Projects
+# Building
+<span class='anchor' id='building'></span>
 <span class='anchor' id='projects'></span>
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:16px 0;">
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">🛠️</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Fault-Diagnosis Agent for a Self-Driving Car</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Cursor Hackathon · RAISE Summit, Paris · 2026</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Built with a team of four in about 12 hours. The agent reads the car's live steering signals, diagnoses faults and cites the requirement behind each diagnosis.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">LLM Agents</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">MCP</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">ROS 2</span>
+</div>
+<a href="https://github.com/gawtamcr/cursor-hack" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;">Code</a>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">♟️</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Chess with a World Action Model</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">ERH Physical AI Hackathon · Zurich · Oct 2026</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">My team fine-tuned the FLUX world action model to play chess over one hackathon weekend.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">World Models</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Fine-Tuning</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Physical AI</span>
+</div>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;">
+<img src="./images/proj-systemantics.svg" alt="Systemantics" style="width:90px;height:90px;object-fit:cover;">
+</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Real-Time Controller for Collaborative Robots</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Systemantics · Bangalore · 2022–2023</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Built the complete system controller from scratch in C++ for the company's cobot range, from motor drivers over CAN to smooth trajectories on a real-time Linux kernel.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">C++</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">ROS2 / MoveIt2</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">SocketCAN / FDCAN</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Linux PREEMPT RT</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Behavior Trees</span>
+</div>
+</div>
+</div>
+
+<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
+<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;font-size:36px;">🔋</div>
+<div style="padding:12px 14px;">
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">Battery Pack and BMS for a Hyperloop Pod</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">Avishkar Hyperloop · IIT Madras · 2020–2021</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Led a team of four that built the first custom battery management system in the Indian Hyperloop scene. We kept going through lockdown after two members quit, and won Most Scalable Design from Zeleros.</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Battery Pack Design</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">BMS</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">COMSOL</span>
+<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Altium</span>
+</div>
+</div>
+</div>
 
 <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
 <div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;">
 <img src="./images/proj-stl-flow.svg" alt="STL Flow Matching" style="width:90px;height:90px;object-fit:cover;">
 </div>
 <div style="padding:12px 14px;">
-<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:8px;">STL-Guided Flow Matching for Long-Horizon Manipulation</div>
+<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:4px;">STL-Guided Flow Matching for Long-Horizon Manipulation</div>
+<div style="font-size:11px;color:#9ca3af;font-weight:500;margin-bottom:6px;">MSc Thesis · ABB Robotics · 2026</div>
+<div style="font-size:12px;color:#374151;margin-bottom:8px;">Temporal logic rules steer a pretrained generative motion model at inference, so new requirements need no retraining.</div>
 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Flow Matching</span>
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Signal Temporal Logic</span>
@@ -208,7 +110,6 @@ If any of this resonates — or you just want to chat robots — feel free to <a
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">PyTorch</span>
 <span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">MuJoCo</span>
 </div>
-<span style="background:#f3f4f6;color:#6b7280;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">code – coming soon</span>
 </div>
 </div>
 
@@ -281,28 +182,10 @@ If any of this resonates — or you just want to chat robots — feel free to <a
 </div>
 </div>
 
-<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;display:flex;">
-<div style="background:#e2eff9;flex-shrink:0;width:90px;display:flex;align-items:center;justify-content:center;">
-<img src="./images/proj-systemantics.svg" alt="Systemantics" style="width:90px;height:90px;object-fit:cover;">
-</div>
-<div style="padding:12px 14px;">
-<div style="font-weight:700;font-size:13px;color:#111827;margin-bottom:8px;">Full System Controller for Cobot Platform @ Systemantics</div>
-<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">C++</span>
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">ROS2 / MoveIt2</span>
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">SocketCAN / FDCAN</span>
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Linux PREEMPT RT</span>
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Behavior Trees</span>
-<span style="background:#f3f4f6;color:#374151;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;">Gazebo</span>
-</div>
-<span style="font-size:12px;color:#9ca3af;font-style:italic;">Code – coming soon</span>
-</div>
-</div>
-
 </div>
 
 
-# Work Experiences
+# Work Experience
 <span class='anchor' id='work-experiences'></span>
 
 <div style="position:relative;padding-left:28px;margin:16px 0;">
@@ -445,6 +328,171 @@ If any of this resonates — or you just want to chat robots — feel free to <a
 </div>
 
 
+# News
+<span class='anchor' id='news'></span>
+
+<div style="position:relative;padding-left:28px;margin:16px 0;">
+<div style="position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:#e5e7eb;border-radius:1px;"></div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.10</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🛠️ Build</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">At the <strong>ERH Physical AI Hackathon</strong> in Zurich, my team fine-tuned the FLUX world action model to play chess.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.10</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🛠️ Build</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Took part in the <strong>Hack-Nation 7th Global AI Hackathon</strong>.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#3b82f6;border:2px solid white;box-shadow:0 0 0 2px #3b82f6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.09</span>&nbsp;<span style="background:#dbeafe;color:#1e40af;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">📄 Paper</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Presented our privacy-aware 3D scene graph work at the <strong>ECCV 2026 PFATCV</strong> workshop in Malmö. The paper is also accepted as a full paper at an <strong>ICPR 2026</strong> workshop.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#8b5cf6;border:2px solid white;box-shadow:0 0 0 2px #8b5cf6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.06</span>&nbsp;<span style="background:#ede9fe;color:#4c1d95;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🎓 Milestone</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Completed my MSc at <strong>KTH</strong> and my thesis at <strong>ABB Robotics</strong> on generative motion planning guided by temporal logic.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#f59e0b;border:2px solid white;box-shadow:0 0 0 2px #f59e0b;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.05</span>&nbsp;<span style="background:#fef3c7;color:#78350f;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🏆 Award</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Our 3D scene graph paper won <strong>Best Paper Award (Long Oral)</strong> at <strong>IMPROVE 2026</strong>.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#3b82f6;border:2px solid white;box-shadow:0 0 0 2px #3b82f6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2026.01</span>&nbsp;<span style="background:#dbeafe;color:#1e40af;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">👔 Position</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Started Master's Thesis research at <strong>ABB Robotics</strong>, focusing on generative models for safe long-horizon manipulation under formal specifications.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#3b82f6;border:2px solid white;box-shadow:0 0 0 2px #3b82f6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2025.10</span>&nbsp;<span style="background:#dbeafe;color:#1e40af;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">📄 Paper</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Presented our work on taxonomy-guided vision-language models at the <strong>IROS 2025 ROMADO</strong> workshop.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#10b981;border:2px solid white;box-shadow:0 0 0 2px #10b981;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2025.07</span>&nbsp;<span style="background:#d1fae5;color:#065f46;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">👔 Position</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Joined Device Research Internship analyzing 3D Scene Graphs at <strong>Ericsson Research</strong> in Lund, Sweden.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#8b5cf6;border:2px solid white;box-shadow:0 0 0 2px #8b5cf6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2024.08</span>&nbsp;<span style="background:#ede9fe;color:#4c1d95;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🎓 Milestone</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Started Master of Science in Systems, Controls, and Robotics at <strong>KTH Royal Institute of Technology</strong>.</div>
+</div>
+
+<div style="position:relative;margin-bottom:14px;">
+<div style="position:absolute;left:-22px;top:4px;width:10px;height:10px;border-radius:50%;background:#8b5cf6;border:2px solid white;box-shadow:0 0 0 2px #8b5cf6;"></div>
+<div><span style="font-size:11px;color:#9ca3af;font-weight:500;">2024.05</span>&nbsp;<span style="background:#ede9fe;color:#4c1d95;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600;">🎓 Milestone</span></div>
+<div style="margin-top:3px;font-size:13px;color:#374151;">Graduated with Dual Degree in Engineering Design and Robotics at <strong>IIT Madras</strong>, concluding a thesis on Structure from Motion using COLMAP.</div>
+</div>
+
+</div>
+
+
+# Publications
+<span class='anchor' id='publications'></span>
+
+<p style="font-size:13px;color:#374151;margin-bottom:16px;"><em>For the full publication list, see my <a href="https://scholar.google.com/citations?user=Qy-ByYcAAAAJ&hl=en" target="_blank">Google Scholar</a>.</em></p>
+
+<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
+  <tbody>
+  <tr>
+    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
+      <a href="https://openreview.net/pdf?id=ZENyCqjkxa" target="_blank">
+        <img src="./images/pdf.png" width="100" height="100">
+      </a>
+    </td>
+    <td style="padding:10px 14px;">
+      <span style="font-weight:700;font-size:13px;">Scene Understanding in Deformable Object Manipulation via Taxonomy-Guided Vision-Language Models</span>
+      <br><span style="font-size:12px;color:#374151;"><b>Gawtam Chithra Ramesh</b>, David Blanco-Mulero, Yifei Dong, Júlia Borràs Sol, Carme Torras, Florian T. Pokorny</span>
+      <br><em style="font-size:12px;">IROS 2025 ROMADO Workshop</em>
+      <br style="margin-top:6px;">
+      <a href="https://openreview.net/pdf?id=ZENyCqjkxa" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">paper</a>
+      <a href="https://sites.google.com/view/tax-guided-vlm?pli=1" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">project page</a>
+      <a href="https://github.com/gawtamcr/vlm-taxonomy" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">code</a>
+    </td>
+  </tr>
+  </tbody>
+</table>
+
+<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
+  <tbody>
+  <tr>
+    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
+      <a href="https://www.researchgate.net/publication/417269313_Robust_Object-layer_Construction_of_3D_Scene_Graphs_Using_Instance_Segmentation" target="_blank">
+        <img src="./images/pdf.png" width="100" height="100">
+      </a>
+    </td>
+    <td style="padding:10px 14px;">
+      <span style="font-weight:700;font-size:13px;">Robust Object-layer Construction of 3D Scene Graphs Using Instance Segmentation</span>
+      <br><span style="font-size:12px;color:#374151;"> <b>Gawtam Chithra Ramesh</b>, Püren Güler, Hiba Alqaysi, Marcus Valtonen Örnhag, Héctor Caltenco, and Erdal Akin </span>
+      <br><em style="font-size:12px;">IMPROVE 2026</em>
+      <br style="margin-top:6px;">
+      <a href="https://www.researchgate.net/publication/417269313_Robust_Object-layer_Construction_of_3D_Scene_Graphs_Using_Instance_Segmentation" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">paper</a>
+      <span style="background:#fef3c7;color:#78350f;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;display:inline-block;margin:4px 3px 0 0;">🏆 Best Paper Award · Long Oral</span>
+      <!-- <br><span style="font-size:12px;color:#6b7280;margin-top:4px;display:block;">[GAWTAM_TO_FILL: 1–2 sentence description of the paper]</span> -->
+    </td>
+  </tr>
+  </tbody>
+</table>
+
+<table style="MARGIN-BOTTOM: 10px; FONT-SIZE: 13px; BORDER-COLLAPSE: collapse; TEXT-ALIGN: left; WIDTH: 98%; BACKGROUND-COLOR: #f6fbfe">
+  <tbody>
+  <tr>
+    <td class="left" style="FONT-SIZE: 10px; TEXT-ALIGN: center; WIDTH: 110px; BACKGROUND-COLOR: #e2eff9; padding:8px;">
+      <a href="https://link.springer.com/chapter/10.1007/978-3-032-39388-3_2" target="_blank">
+        <img src="./images/pdf.png" width="100" height="100">
+      </a>
+    </td>
+    <td style="padding:10px 14px;">
+      <span style="font-weight:700;font-size:13px;">Synchronized RGB-D Inpainting for Privacy-Aware 3D Scene Graph Construction</span>
+      <br><span style="font-size:12px;color:#374151;"><b>Gawtam Chithra Ramesh</b>, Püren Güler, Hiba Alqaysi, Marcus Valtonen Örnhag, Héctor Caltenco, Kayode Sakariyah Adewole, and Erdal Akin </span>
+      <br><em style="font-size:12px;">ICPR 2026 Workshop PIDM4HCPS (full paper). Also presented at the ECCV 2026 Workshop PFATCV, Malmö.</em>
+      <br style="margin-top:6px;">
+      <a href="https://link.springer.com/chapter/10.1007/978-3-032-39388-3_2" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">paper</a>
+      <a href="https://fd301.github.io/PFATCV26ECCV/" target="_blank" style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;text-decoration:none;margin:4px 3px 0 0;display:inline-block;">ECCV workshop</a>
+      <!-- <br><span style="font-size:12px;color:#6b7280;margin-top:4px;display:block;">[GAWTAM_TO_FILL: 1–2 sentence description of the paper]</span> -->
+    </td>
+  </tr>
+  </tbody>
+</table>
+
+
+# Honors and Awards
+<span class='anchor' id='honors-and-awards'></span>
+
+<div style="display:flex;flex-direction:column;gap:10px;margin:16px 0;">
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🏆</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>Best Paper Award (Long Oral)</strong>, IMPROVE 2026, for "Robust Object-layer Construction of 3D Scene Graphs Using Instance Segmentation"</span>
+</div>
+
+<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🏆</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>IIT Madras Young Research Fellowship</strong>, selected among top 30 of 800+ students based on research potential (2021)</span>
+</div>
+
+<div style="background:#fffbeb;border-left:4px solid #00b100;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🥇</span>
+<span style="font-size:13px;color:#374151;font-weight:500;"><strong>"Most Scalable Design" Award by Zeleros</strong> (Spanish Hyperloop company); top 24 teams at European Hyperloop Week, Valencia (2021)</span>
+</div>
+
+<div style="background:#f9fafb;border-left:4px solid #9ca3af;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
+<span style="font-size:20px;line-height:1;">🎖️</span>
+<span style="font-size:13px;color:#374151;font-weight:500;">Secured 99.10 percentile in JEE Mains (1.5M candidates), 97.64 percentile in JEE Advanced, and AIR 52 in UCEED (50k candidates).</span>
+</div>
+
+</div>
+
 
 # Skills
 <span class='anchor' id='skills'></span>
@@ -512,34 +560,6 @@ If any of this resonates — or you just want to chat robots — feel free to <a
 </div>
 
 
-# Honors and Awards
-<span class='anchor' id='honors-and-awards'></span>
-
-<div style="display:flex;flex-direction:column;gap:10px;margin:16px 0;">
-
-<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
-<span style="font-size:20px;line-height:1;">🏆</span>
-<span style="font-size:13px;color:#374151;font-weight:500;"><strong>Best Paper Award (Long Oral)</strong> — IMPROVE 2026 for "Robust Object-layer Construction of 3D Scene Graphs Using Instance Segmentation"</span>
-</div>
-
-<div style="background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
-<span style="font-size:20px;line-height:1;">🏆</span>
-<span style="font-size:13px;color:#374151;font-weight:500;"><strong>IIT Madras Young Research Fellowship</strong> — selected among top 30 of 800+ students based on research potential (2021)</span>
-</div>
-
-<div style="background:#fffbeb;border-left:4px solid #00b100;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
-<span style="font-size:20px;line-height:1;">🥇</span>
-<span style="font-size:13px;color:#374151;font-weight:500;"><strong>"Most Scalable Design" Award by Zeleros</strong> (Spanish Hyperloop company); top 24 teams at European Hyperloop Week, Valencia (2021)</span>
-</div>
-
-<div style="background:#f9fafb;border-left:4px solid #9ca3af;border-radius:6px;padding:12px 16px;display:flex;align-items:center;gap:12px;">
-<span style="font-size:20px;line-height:1;">🎖️</span>
-<span style="font-size:13px;color:#374151;font-weight:500;">Secured 99.10 percentile in JEE Mains (1.5M candidates), 97.64 percentile in JEE Advanced (10k candidates), and AIR 52 in UCEED (50k candidates).</span>
-</div>
-
-</div>
-
-
 # Services and Responsibilities
 <span class='anchor' id='services'></span>
 
@@ -580,11 +600,11 @@ If any of this resonates — or you just want to chat robots — feel free to <a
 </div>
 
 
-# Educations
+# Education
 <span class='anchor' id='educations'></span>
-  08/2024 - 07/2026
+  08/2024 - 06/2026
 
-  Master of Science in Systems, Controls, and Robotics
+  Master of Science in Systems, Control and Robotics (GPA 4.62/5.0)
 
   KTH Royal Institute of Technology, Sweden
 

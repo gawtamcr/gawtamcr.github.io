@@ -3,14 +3,14 @@ main:
   - title: "About Me"
     url: "/#about-me"
 
-  - title: "Research Interests"
-    url: "/#research-interests"
+  - title: "Building"
+    url: "/#building"
+
+  - title: "Work Experience"
+    url: "/#work-experiences"
 
   - title: "News"
     url: "/#news"
-
-  - title: "Work Experiences"
-    url: "/#work-experiences"
 
   - title: "Publications"
     url: "/#publications"
@@ -18,8 +18,11 @@ main:
   - title: "Honors and Awards"
     url: "/#honors-and-awards"
 
+  - title: "Skills"
+    url: "/#skills"
+
   - title: "Services"
     url: "/#services"
 
-  - title: "Educations"
+  - title: "Education"
     url: "/#educations"
